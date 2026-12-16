@@ -4,23 +4,17 @@
 
 <h1>Hi 👋, I'm Kouser Ahamed</h1>
 
-<h3>Frontend Developer (Intern) @ Next Page Technology Ltd. &nbsp;•&nbsp; Vue.js & Nuxt.js &nbsp;•&nbsp; Full-Stack MERN Developer</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Frontend+Developer+%40+Next+Page+Technology+Ltd." alt="Frontend Developer @ Next Page Technology Ltd." />
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=800&lines=Frontend+Developer+%7C+Full-Stack+MERN+Developer;Vue.js+%7C+Nuxt.js+%7C+TypeScript+%7C+Tailwind+CSS;Next.js+%7C+React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;JWT+%7C+RBAC+%7C+Stripe+%7C+Google+OAuth+%7C+REST+APIs;Building+Clean%2C+Scalable+%26+Secure+Web+Apps" alt="Typing SVG" />
-</p>
-
-📍 **Dhaka, Bangladesh** &nbsp;|&nbsp; 💼 **Open to Full-time, Remote & Hybrid roles**
+📍 **Dhaka, Bangladesh** 
 
 <p>
   <a href="https://kouser-ahamed.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
   <a href="https://linkedin.com/in/kouser-ahamed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/kouser-ahamed"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  </a>
   <a href="mailto:kouserahamed.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.facebook.com/kouserahamed420"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 </p>
-
-
 
 </div>
 
@@ -28,67 +22,22 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Frontend Developer** skilled in **JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt.js, Node.js, Express.js, and MongoDB**, with hands-on experience building **scalable, secure full-stack applications**. I'm currently working as an intern at **Next Page Technology Ltd.**, building responsive, reusable dashboard interfaces for a School Management System.
+I'm a **Frontend Developer** at **Next Page Technology Ltd.**, where I design and build responsive, reusable dashboard interfaces for a School Management System with **Vue.js** and **Nuxt.js**.
 
-I'm proficient in **RESTful APIs, JWT-based authentication, RBAC, and Stripe / Google OAuth integrations**, and I care about writing clean code, solving complex problems, and delivering impactful solutions — while growing as a **Full Stack Software Engineer**.
+Alongside my frontend work, I build end-to-end web applications, from REST APIs and authentication to database design and deployment. I care about clean architecture, maintainable code and polished user experiences, and I'm growing toward a **Full Stack Software Engineer** role.
 
-<table>
-<tr>
-<td>
+| Area | Tech Stack |
+|:--|:--|
+| 💻 **Languages** | TypeScript, JavaScript, Python, C |
+| 🎨 **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Tailwind CSS, HTML5, CSS3 |
+| ⚙️ **Backend** | Node.js, Express.js, Django, Django REST Framework |
+| 🗄️ **Databases** | MongoDB, MySQL, PostgreSQL |
+| 🚀 **Deployment** | Docker, Vercel, Netlify |
 
-- 🎓 **B.Sc. in CSE** — Daffodil International University
-- 💼 **Frontend Developer (Intern)** — Next Page Technology Ltd.
-- 🏫 Working on **EduGuard360** — School Management System
-- 🟢 Currently deepening my expertise in **Vue.js & Nuxt.js**
-
-</td>
-<td>
-
-- 🔐 JWT auth with **auto token refresh** & **RBAC**
-- 🌐 **Multilingual (English / Bangla)** interfaces
-- 💳 **Stripe** payments, booking systems & CRUD apps
-- 🚀 Focused on **clean, maintainable & performant** code
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Professional Experience
-
-### 🏢 Frontend Developer (Intern) — Next Page Technology Ltd.
-📍 Uttara-3, Dhaka (On-site) &nbsp;|&nbsp; 🗓️ **Oct 2026 – Present**
-
-**Project:** **EduGuard360 Client** — a web-based School Management System dashboard for administrators, teachers, students, and parents to manage academic, attendance, and fee workflows.
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-- 🎨 Built **responsive, reusable dashboard interfaces** for student, teacher, parent, and staff modules.
-- 🔐 Implemented **secure JWT authentication with automatic token refresh** and **role-based access control**.
-- 🌐 Added **English / Bangla language support** for a smooth, multilingual user experience.
-
----
-
-### 🏢 MERN Stack Developer (Intern) — CodeOnix
-📍 Remote &nbsp;|&nbsp; 🗓️ **Jun 2026 – Sep 2026**
-
-**Project:** **OnixSchool Management System** — a full-stack school administration platform covering academic, attendance, assessment, fee, communication, and online-class workflows across five user roles.
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-
-- 🏗️ Contributed to a **large-scale MERN platform** — **257 REST APIs, 32 models, 5 role-based dashboards**.
-- 🔐 Implemented **JWT authentication, RBAC, and Zod validation**.
-- 💳 Integrated **Stripe / EasyPaisa payments**, **Google Meet & Zoom OAuth** for online classes, **Cloudinary** uploads, **Nodemailer** notifications, and **node-cron** meeting reminders.
+- 💼 **Frontend Developer** — Next Page Technology Ltd.
+- 🎓 **B.Sc. in Computer Science & Engineering** — Daffodil International University, Savar, Dhaka
+  <br/>🗓️ Jan 2022 – Jan 2026 &nbsp;|&nbsp; 📈 **CGPA: 3.36 / 4.00**
+- 🗣️ **Languages** — 🇧🇩 Bengali &nbsp;|&nbsp; 🇬🇧 English
 
 ---
 
@@ -176,26 +125,9 @@ A full-stack platform connecting food owners and communities to reduce food wast
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg" width="40" height="40" alt="Nuxt.js"/><br/><sub><b>Nuxt.js</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React.js"/><br/><sub><b>React.js</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.simpleicons.org/nextdotjs/000000/ffffff" width="40" height="40" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="40" height="40" alt="Redux Toolkit"/><br/><sub><b>Redux Toolkit</b></sub></td>
-    <td align="center" width="105"><img src="https://pinia.vuejs.org/logo.svg" width="40" height="40" alt="Pinia"/><br/><sub><b>Pinia</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/reactquery/FF4154" width="40" height="40" alt="TanStack Query"/><br/><sub><b>TanStack Query</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/reacthookform/EC5990" width="40" height="40" alt="React Hook Form"/><br/><sub><b>React Hook Form</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/zod/3E67B1" width="40" height="40" alt="Zod"/><br/><sub><b>Zod</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="Context API"/><br/><sub><b>Context API</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/heroui-inc.png?size=80" width="40" height="40" alt="HeroUI"/><br/><sub><b>HeroUI</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/nuxt.png?size=80" width="40" height="40" alt="Nuxt UI"/><br/><sub><b>Nuxt UI</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/daisyui/5A0EF8" width="40" height="40" alt="DaisyUI"/><br/><sub><b>DaisyUI</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/framer/0055FF/ffffff" width="40" height="40" alt="Framer Motion"/><br/><sub><b>Framer Motion</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/swiper/6332F6" width="40" height="40" alt="Swiper"/><br/><sub><b>Swiper</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/recharts.png?size=80" width="40" height="40" alt="Recharts"/><br/><sub><b>Recharts</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/intlify.png?size=80" width="40" height="40" alt="i18n (EN/BN)"/><br/><sub><b>i18n (EN/BN)</b></sub></td>
   </tr>
 </table>
 
@@ -205,12 +137,8 @@ A full-stack platform connecting food owners and communities to reduce food wast
   <tr>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.simpleicons.org/express/000000/ffffff" width="40" height="40" alt="Express.js"/><br/><sub><b>Express.js</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongoose/mongoose-original.svg" width="40" height="40" alt="Mongoose"/><br/><sub><b>Mongoose</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/prisma/2D3748/ffffff" width="40" height="40" alt="Prisma ORM"/><br/><sub><b>Prisma ORM</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/jsonwebtokens/000000/ffffff" width="40" height="40" alt="JWT"/><br/><sub><b>JWT</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/better-auth.png?size=80" width="40" height="40" alt="Better Auth"/><br/><sub><b>Better Auth</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="40" height="40" alt="Google OAuth"/><br/><sub><b>Google OAuth</b></sub></td>
-    <td align="center" width="105"><img src="https://github.com/nodemailer.png?size=80" width="40" height="40" alt="Nodemailer"/><br/><sub><b>Nodemailer</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="40" height="40" alt="Django"/><br/><sub><b>Django</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" width="40" height="40" alt="Django REST Framework"/><br/><sub><b>DRF</b></sub></td>
   </tr>
 </table>
 
@@ -224,6 +152,16 @@ A full-stack platform connecting food owners and communities to reduce food wast
   </tr>
 </table>
 
+### 🚀 Deployment
+
+<table>
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.simpleicons.org/vercel/000000/ffffff" width="40" height="40" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" width="40" height="40" alt="Netlify"/><br/><sub><b>Netlify</b></sub></td>
+  </tr>
+</table>
+
 ### 🧰 Tools & Integrations
 
 <table>
@@ -231,8 +169,6 @@ A full-stack platform connecting food owners and communities to reduce food wast
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.simpleicons.org/github/181717/ffffff" width="40" height="40" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.simpleicons.org/vercel/000000/ffffff" width="40" height="40" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
-    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" width="40" height="40" alt="Netlify"/><br/><sub><b>Netlify</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe"/><br/><sub><b>Stripe</b></sub></td>
     <td align="center" width="105"><img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="40" height="40" alt="Cloudinary"/><br/><sub><b>Cloudinary</b></sub></td>
   </tr>
@@ -252,60 +188,28 @@ A full-stack platform connecting food owners and communities to reduce food wast
 </table>
 
 ### 🧠 Core Concepts
-![REST APIs](https://img.shields.io/badge/🔗_RESTful_APIs-02569B?style=for-the-badge)
-![Auth](https://img.shields.io/badge/🔐_Authentication_%26_Authorization-4F46E5?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/👥_RBAC_%26_Protected_Routes-2E7D32?style=for-the-badge)
-![Data Modeling](https://img.shields.io/badge/🧩_SQL_%26_NoSQL_Data_Modeling-4479A1?style=for-the-badge)
-![Search](https://img.shields.io/badge/🔍_Search_%26_Filtering_($regex)-47A248?style=for-the-badge)
-![Pagination](https://img.shields.io/badge/📄_Server--side_Pagination-13AA52?style=for-the-badge)
-![Role-Based Dashboards](https://img.shields.io/badge/📊_Role--Based_Dashboards-6D28D9?style=for-the-badge)
-![CRUD](https://img.shields.io/badge/🔄_CRUD_Operations-0891B2?style=for-the-badge)
-![API Integration](https://img.shields.io/badge/🔌_API_Integration-0EA5E9?style=for-the-badge)
-![Responsive Design](https://img.shields.io/badge/📱_Responsive_Web_Design-EC4899?style=for-the-badge)
-![OOP](https://img.shields.io/badge/🧱_OOP-F59E0B?style=for-the-badge)
-![Deployment](https://img.shields.io/badge/🚀_Deployment_Workflows-10B981?style=for-the-badge)
-
-### 🤝 Interpersonal Skills
-![Problem Solving](https://img.shields.io/badge/🧩_Problem_Solving-334155?style=for-the-badge)
-![Communication](https://img.shields.io/badge/💬_Communication-334155?style=for-the-badge)
-![Team Collaboration](https://img.shields.io/badge/🤝_Team_Collaboration-334155?style=for-the-badge)
-![Adaptability](https://img.shields.io/badge/🔁_Adaptability-334155?style=for-the-badge)
-![Attention to Detail](https://img.shields.io/badge/🔎_Attention_to_Detail-334155?style=for-the-badge)
-
----
-
-## 🎓 Education
-
-**Daffodil International University** — Savar, Dhaka
-🎓 B.Sc. in **Computer Science & Engineering** &nbsp;|&nbsp; 🗓️ Jan 2022 – Jan 2026 &nbsp;|&nbsp; 📈 **CGPA: 3.36 / 4.00**
-
-## 🗣️ Languages
-
-🇧🇩 **Bengali** — Native &nbsp;|&nbsp; 🇬🇧 **English** — Professional Working Proficiency
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-0F172A?style=for-the-badge)
+![Authentication & Authorization](https://img.shields.io/badge/Authentication_%26_Authorization-0F172A?style=for-the-badge)
+![RBAC](https://img.shields.io/badge/Role--Based_Access_Control-0F172A?style=for-the-badge)
+![Data Modeling](https://img.shields.io/badge/SQL_%26_NoSQL_Data_Modeling-0F172A?style=for-the-badge)
+![State Management](https://img.shields.io/badge/State_Management-0F172A?style=for-the-badge)
+![Component Architecture](https://img.shields.io/badge/Component--Based_Architecture-0F172A?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive_Web_Design-0F172A?style=for-the-badge)
+![OOP](https://img.shields.io/badge/Object--Oriented_Programming-0F172A?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/Deployment_%26_CI%2FCD-0F172A?style=for-the-badge)
 
 ---
 
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kouser-ahamed&theme=radical" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kouser-ahamed&theme=tokyonight" alt="Top Languages by Repo" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kouser-ahamed&theme=tokyonight" alt="Top Languages by Commit" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kouser-ahamed&theme=radical" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kouser-ahamed&theme=radical" />
-</div>
-
-## 📊 Contribution Graph
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/0A66C2/kouser-ahamed" alt="Kouser Ahamed's Contribution Graph" width="100%" />
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kouser-ahamed&theme=tokyonight&utcOffset=6" alt="Commits by Hour" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kouser-ahamed&theme=tokyonight" alt="GitHub Stats" />
 </div>
 
 ---
