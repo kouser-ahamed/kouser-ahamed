@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/kouser-ahamed/kouser-ahamed/blob/main/Banner-2.png?raw=true" alt="Banner" width="100%" />
+<img src="banner-v3.png" alt="Banner" width="100%" />
 
 <h1>Hi 👋, I'm Kouser Ahamed</h1>
 
@@ -11,7 +11,6 @@
 <p>
   <a href="https://kouser-ahamed.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
   <a href="https://linkedin.com/in/kouser-ahamed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  </a>
   <a href="mailto:kouserahamed.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.facebook.com/kouserahamed420"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 </p>

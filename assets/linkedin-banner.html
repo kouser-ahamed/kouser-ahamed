@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>
+  /* LinkedIn shows this 1584x396 image at about half size, so every text here is at least 22px. */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; }
+  body { font-family: 'Inter', sans-serif; color: #e6e9f5; background: #090d1c; position: relative; }
+
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); }
+  .b1 { width: 560px; height: 320px; left: -60px; bottom: -200px; background: #3d59a1; opacity: .45; }
+  .b2 { width: 480px; height: 280px; right: 200px; bottom: -200px; background: #7c3aed; opacity: .35; }
+  .b3 { width: 420px; height: 260px; right: -120px; top: -140px; background: #0ea5e9; opacity: .30; }
+  .grid { position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(122,162,247,.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(122,162,247,.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 65% 90% at 62% 50%, #000 30%, transparent 85%); }
+  .line { position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
+    background: linear-gradient(90deg, transparent, #7aa2f7 25%, #bb9af7 60%, #7dcfff 85%, transparent); }
+
+  /* profile photo covers roughly the left 25% and lower half: keep content right of it */
+  .wrap { position: absolute; left: 450px; right: 60px; top: 0; bottom: 0;
+          display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+
+  .status { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: .5px;
+    color: #9ece6a; padding: 7px 16px; border-radius: 999px; background: rgba(158,206,106,.10); border: 1.5px solid rgba(158,206,106,.35); }
+  .status i { width: 11px; height: 11px; border-radius: 50%; background: #9ece6a; box-shadow: 0 0 12px #9ece6a; }
+
+  h1 { font-size: 76px; font-weight: 800; letter-spacing: -1.8px; line-height: 1; margin: 16px 0 12px;
+       background: linear-gradient(90deg, #ffffff 0%, #dfe5ff 55%, #c9b2ff 100%);
+       -webkit-background-clip: text; color: transparent; }
+  .role { font-size: 32px; font-weight: 700; color: #e6e9f5; }
+  .role b { color: #89b4ff; font-weight: 700; }
+  .tag { font-size: 25px; font-weight: 500; color: #b4bce0; margin-top: 8px; }
+
+  .contact { display: flex; gap: 30px; margin-top: 20px; }
+  .c { display: flex; align-items: center; gap: 10px; font-size: 23px; font-weight: 600; color: #f1f3ff; }
+  .c img { width: 26px; height: 26px; }
+
+  .icons { display: grid; grid-template-columns: repeat(3, 76px); gap: 14px; flex-shrink: 0; }
+  .t { width: 76px; height: 76px; border-radius: 18px; display: grid; place-items: center;
+       background: rgba(22,27,52,.92); border: 1px solid rgba(255,255,255,.12); box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  .t img { width: 42px; height: 42px; }
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="grid"></div>
+<div class="line"></div>
+
+<div class="wrap">
+  <div>
+    <div class="status"><i></i>OPEN TO OPPORTUNITIES</div>
+    <h1>Kouser Ahamed</h1>
+    <div class="role">Software Engineer <b>· Frontend Developer</b></div>
+    <div class="tag">Next Page Technology Ltd. · Vue.js &amp; Nuxt.js</div>
+    <div class="contact">
+      <div class="c"><img src="https://cdn.simpleicons.org/gmail/EA4335">kouserahamed.dev@gmail.com</div>
+      <div class="c"><img src="https://cdn.simpleicons.org/whatsapp/25D366">+880 1322-699296</div>
+    </div>
+  </div>
+
+  <div class="icons">
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></div>
+    <div class="t"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"></div>
+    <div class="t"><img src="https://cdn.simpleicons.org/django/44b78b"></div>
+    <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"></div>
+  </div>
+</div>
+</body>
+</html>

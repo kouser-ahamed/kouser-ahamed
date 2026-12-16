@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 400px; overflow: hidden; }
+  body { font-family: 'Inter', sans-serif; color: #e6e9f5; background: #090d1c; position: relative; }
+
+  /* background */
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; }
+  .b1 { width: 520px; height: 300px; left: -120px; top: -140px; background: #3d59a1; }
+  .b2 { width: 460px; height: 280px; right: 260px; bottom: -190px; background: #7c3aed; opacity: .35; }
+  .b3 { width: 380px; height: 240px; right: -120px; top: -120px; background: #0ea5e9; opacity: .28; }
+  .grid { position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(122,162,247,.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(122,162,247,.06) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(ellipse 70% 90% at 60% 50%, #000 30%, transparent 85%); }
+  .line { position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, #7aa2f7 25%, #bb9af7 60%, #7dcfff 85%, transparent); opacity: .8; }
+
+  .wrap { position: relative; display: flex; align-items: center; height: 100%; padding: 0 72px; gap: 56px; }
+  .left { flex: 1; }
+
+  .status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: .4px;
+    color: #9ece6a; padding: 6px 12px; border-radius: 999px; background: rgba(158,206,106,.08); border: 1px solid rgba(158,206,106,.28); }
+  .status i { width: 8px; height: 8px; border-radius: 50%; background: #9ece6a; box-shadow: 0 0 10px #9ece6a; }
+
+  h1 { font-size: 70px; font-weight: 800; letter-spacing: -1.6px; line-height: 1.05; margin: 14px 0 10px;
+       background: linear-gradient(90deg, #ffffff 0%, #c0caf5 55%, #bb9af7 100%);
+       -webkit-background-clip: text; color: transparent; }
+  .role { font-size: 27px; font-weight: 600; color: #c0caf5; }
+  .role b { font-weight: 600; background: linear-gradient(90deg, #7aa2f7, #7dcfff); -webkit-background-clip: text; color: transparent; }
+  .tag { font-size: 19px; color: #8b93b8; margin-top: 8px; }
+
+  .links { display: flex; gap: 22px; margin-top: 18px; }
+  .links.contact { margin-top: 10px; }
+  .link { display: flex; align-items: center; gap: 8px; font: 500 16px 'JetBrains Mono', monospace; color: #a9b1d6; }
+  .link img { width: 20px; height: 20px; }
+
+  /* right side */
+  .right { position: relative; width: 560px; height: 300px; }
+  .card { position: absolute; right: 0; top: 18px; width: 500px; border-radius: 16px; overflow: hidden;
+          background: rgba(15,19,38,.88); border: 1px solid rgba(122,162,247,.25);
+          box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 40px rgba(122,162,247,.08); }
+  .bar { display: flex; align-items: center; gap: 8px; padding: 11px 16px; background: rgba(255,255,255,.03);
+         border-bottom: 1px solid rgba(255,255,255,.06); }
+  .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .file { margin-left: 10px; font: 400 12.5px 'JetBrains Mono', monospace; color: #565f89; }
+  pre { font: 400 14.5px/1.7 'JetBrains Mono', monospace; padding: 16px 22px 18px; color: #c0caf5; }
+  .k { color: #bb9af7; } .v { color: #7dcfff; } .p { color: #73daca; } .s { color: #9ece6a; } .c { color: #565f89; }
+
+  .tile { position: absolute; width: 58px; height: 58px; border-radius: 15px; display: grid; place-items: center;
+          background: rgba(22,27,52,.92); border: 1px solid rgba(255,255,255,.10);
+          box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  .tile img { width: 32px; height: 32px; }
+
+  .stack { position: absolute; right: 0; bottom: 0; width: 500px; display: flex; justify-content: space-between; }
+  .stack .tile { position: static; width: 50px; height: 50px; border-radius: 13px; }
+  .stack .tile img { width: 26px; height: 26px; }
+
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="grid"></div>
+<div class="line"></div>
+
+<div class="wrap">
+  <div class="left">
+    <div class="status"><i></i>OPEN TO OPPORTUNITIES</div>
+    <h1>Kouser Ahamed</h1>
+    <div class="role">Frontend Developer <b>@ Next Page Technology Ltd.</b></div>
+    <div class="tag">Software Engineer · Vue.js &amp; Nuxt.js · Dhaka, Bangladesh</div>
+    <div class="links">
+      <div class="link"><img src="https://cdn.simpleicons.org/github/c0caf5">kouser-ahamed</div>
+      <div class="link"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg">in/kouser-ahamed</div>
+      <div class="link"><img src="https://cdn.simpleicons.org/netlify/00C7B7">kouser-ahamed.netlify.app</div>
+    </div>
+    <div class="links contact">
+      <div class="link"><img src="https://cdn.simpleicons.org/gmail/EA4335">kouserahamed.dev@gmail.com</div>
+      <div class="link"><img src="https://cdn.simpleicons.org/whatsapp/25D366">+880 1322-699296</div>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="card">
+      <div class="bar">
+        <div class="dot" style="background:#f7768e"></div>
+        <div class="dot" style="background:#e0af68"></div>
+        <div class="dot" style="background:#9ece6a"></div>
+        <div class="file">developer.ts</div>
+      </div>
+<pre><span class="k">const</span> <span class="v">developer</span> = {
+  <span class="p">role</span>: <span class="s">"Frontend Developer"</span>,
+  <span class="p">frontend</span>: [<span class="s">"Vue"</span>, <span class="s">"Nuxt"</span>, <span class="s">"React"</span>, <span class="s">"Next.js"</span>],
+  <span class="p">backend</span>: [<span class="s">"Node.js"</span>, <span class="s">"Express"</span>, <span class="s">"Django"</span>],
+  <span class="p">focus</span>: <span class="s">"Clean, scalable UI"</span>,
+}; <span class="c">// always learning</span></pre>
+    </div>
+    <div class="stack">
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></div>
+      <div class="tile"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"></div>
+      <div class="tile"><img src="https://cdn.simpleicons.org/django/44b78b"></div>
+      <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

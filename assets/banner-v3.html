@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 400px; overflow: hidden; }
+  body { font-family: 'Inter', sans-serif; color: #f1f3ff; background: #05060f; position: relative; }
+
+  /* aurora */
+  .aurora { position: absolute; inset: 0; opacity: 1;
+    background:
+      radial-gradient(28% 40% at 22% 55%, rgba(56,189,248,.55), transparent 70%),
+      radial-gradient(30% 45% at 50% 30%, rgba(124,58,237,.55), transparent 70%),
+      radial-gradient(26% 40% at 78% 60%, rgba(236,72,153,.40), transparent 70%),
+      radial-gradient(22% 30% at 60% 85%, rgba(16,185,129,.30), transparent 70%); }
+  .shade { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 85% at 50% 50%, rgba(5,6,15,.05), rgba(5,6,15,.55)); }
+  .noise { position: absolute; inset: 0; opacity: .12;
+    background-image: radial-gradient(rgba(255,255,255,.5) .6px, transparent .6px); background-size: 4px 4px; }
+  .ring { position: absolute; border-radius: 50%; border: 1px solid rgba(255,255,255,.08); }
+  .r1 { width: 900px; height: 900px; left: 350px; top: -250px; }
+  .r2 { width: 1300px; height: 1300px; left: 150px; top: -450px; border-color: rgba(255,255,255,.05); }
+
+  .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+
+  .eyebrow { font: 500 21px 'JetBrains Mono', monospace; letter-spacing: 5px; color: #a5b4fc; text-transform: uppercase; }
+  h1 { font-family: 'Space Grotesk', sans-serif; font-size: 92px; font-weight: 700; letter-spacing: -2.5px; line-height: 1; margin: 12px 0 14px;
+       background: linear-gradient(90deg, #7dd3fc 0%, #ffffff 35%, #ffffff 65%, #f0abfc 100%);
+       -webkit-background-clip: text; color: transparent; }
+  .role { font-size: 29px; font-weight: 500; color: #e0e7ff; }
+  .role .sep { color: #6366f1; margin: 0 12px; }
+
+  .glass { margin-top: 24px; display: flex; gap: 22px; padding: 12px 28px; border-radius: 999px;
+           background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14);
+           backdrop-filter: blur(12px); box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  .item { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 500; color: #e5e7f5; }
+  .item img { width: 24px; height: 24px; }
+  .div { width: 1px; background: rgba(255,255,255,.15); }
+
+  .side { position: absolute; top: 50%; transform: translateY(-50%); display: grid; grid-template-columns: 66px; gap: 14px; }
+  .side.l { left: 56px; } .side.r { right: 56px; }
+    .t { width: 66px; height: 66px; border-radius: 18px; display: grid; place-items: center;
+       background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.13);
+       box-shadow: 0 12px 30px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.08); }
+  .t img { width: 36px; height: 36px; }
+</style>
+</head>
+<body>
+<div class="aurora"></div>
+<div class="shade"></div>
+<div class="noise"></div>
+<div class="ring r1"></div><div class="ring r2"></div>
+
+<div class="side l">
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"></div>
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg"></div>
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></div>
+  <div class="t"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff"></div>
+</div>
+<div class="side r">
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"></div>
+  <div class="t"><img src="https://cdn.simpleicons.org/django/44b78b"></div>
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"></div>
+  <div class="t"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"></div>
+</div>
+
+<div class="center">
+  <div class="eyebrow">Software Engineer</div>
+  <h1>Kouser Ahamed</h1>
+  <div class="role">Frontend Developer @ Next Page Technology Ltd.<span class="sep">◆</span>Vue.js &amp; Nuxt.js</div>
+  <div class="glass">
+    <div class="item"><img src="https://cdn.simpleicons.org/github/ffffff">kouser-ahamed</div>
+    <div class="div"></div>
+    <div class="item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg">in/kouser-ahamed</div>
+    <div class="div"></div>
+    <div class="item"><img src="https://cdn.simpleicons.org/gmail/EA4335">kouserahamed.dev@gmail.com</div>
+    <div class="div"></div>
+    <div class="item"><img src="https://cdn.simpleicons.org/whatsapp/25D366">+880 1322-699296</div>
+  </div>
+</div>
+</body>
+</html>
